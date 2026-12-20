@@ -1,5 +1,1 @@
-### Hi there 👋
-
-![Aryan's GitHub Stats](https://vercel.app)
-
-![Top Languages](https://vercel.app)
+[![GitHub Streak](https://streak-stats.demolab.com?user=aryansharmab64-droid)](https://git.io/streak-stats)
